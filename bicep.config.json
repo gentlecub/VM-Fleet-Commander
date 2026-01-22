@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Azure/bicep/main/src/Bicep.Core/Configuration/bicep.config.schema.json",
+  "analyzers": {
+    "core": {
+      "enabled": true,
+      "rules": {
+        "no-hardcoded-env-urls": {
+          "level": "error"
+        },
+        "no-unused-params": {
+          "level": "warning"
+        },
+        "no-unused-vars": {
+          "level": "warning"
+        },
+        "prefer-interpolation": {
+          "level": "warning"
+        },
+        "secure-parameter-default": {
+          "level": "error"
+        },
+        "simplify-interpolation": {
+          "level": "warning"
+        },
+        "protect-commandtoexecute-secrets": {
+          "level": "error"
+        },
+        "use-stable-vm-image": {
+          "level": "warning"
+        },
+        "explicit-values-for-loc-params": {
+          "level": "warning"
+        },
+        "no-hardcoded-location": {
+          "level": "warning"
+        },
+        "outputs-should-not-contain-secrets": {
+          "level": "error"
+        }
+      }
+    }
+  },
+  "moduleAliases": {
+    "local": {
+      "naming": {
+        "modulePath": "modules/naming/naming.bicep"
+      },
+      "resourceGroup": {
+        "modulePath": "modules/resource-group/resource-group.bicep"
+      },
+      "vnet": {
+        "modulePath": "modules/network/vnet.bicep"
+      },
+      "nsg": {
+        "modulePath": "modules/security/nsg.bicep"
+      },
+      "vmLinux": {
+        "modulePath": "modules/compute/vm-linux.bicep"
+      }
+    }
+  }
+}

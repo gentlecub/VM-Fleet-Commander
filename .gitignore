@@ -1,0 +1,120 @@
+# =============================================================================
+# VM Fleet Commander - .gitignore
+# Azure Infrastructure as Code (Bicep/ARM)
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Compiled ARM Templates (generated from Bicep)
+# -----------------------------------------------------------------------------
+# Bicep compiles to ARM JSON - these should be regenerated, not committed
+*.arm.json
+arm-templates/
+
+# -----------------------------------------------------------------------------
+# Sensitive Files - NEVER COMMIT
+# -----------------------------------------------------------------------------
+# Parameter files with secrets (use .secret. naming convention)
+*.secret.json
+*.secret.bicepparam
+**/secrets/
+*.secrets.json
+
+# Azure credentials and tokens
+.azure/
+azureProfile.json
+accessTokens.json
+servicePrincipal.json
+
+# SSH Keys
+*.pem
+*.key
+id_rsa*
+*.ppk
+
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+*.local.json
+
+# -----------------------------------------------------------------------------
+# Terraform (if used alongside Bicep)
+# -----------------------------------------------------------------------------
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# -----------------------------------------------------------------------------
+# Development & IDE
+# -----------------------------------------------------------------------------
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# -----------------------------------------------------------------------------
+# Operating System
+# -----------------------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.Trash-*
+
+# -----------------------------------------------------------------------------
+# Logs and Temporary Files
+# -----------------------------------------------------------------------------
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Deployment outputs
+deployment-outputs/
+*.deployment.json
+
+# -----------------------------------------------------------------------------
+# Package Managers (for scripts/tooling)
+# -----------------------------------------------------------------------------
+node_modules/
+package-lock.json
+yarn.lock
+__pycache__/
+*.pyc
+.Python
+venv/
+.venv/
+
+study/
+docs/
+audits/
